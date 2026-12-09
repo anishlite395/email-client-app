@@ -103,16 +103,16 @@ cd email-client-app/backend
 ##Screenshots
 <table>
   <tr>
-    <td><img src="screenshots/EM1.png" width="400"></td>
-    <td><img src="screenshots/EM2.png" width="400"></td>
-    <td><img src="screenshots/EM3.png" width="400"></td>
-    <td><img src="screenshots/EM4.png" width="400"></td>
-    <td><img src="screenshots/EM5.png" width="400"></td>
-    <td><img src="screenshots/EM6.png" width="400"></td>
-    <td><img src="screenshots/EM7.png" width="400"></td>
-    <td><img src="screenshots/EM8.png" width="400"></td>
-    <td><img src="screenshots/EM9.png" width="400"></td>
-    <td><img src="screenshots/EM10.png" width="400"></td>
+    <td><img src="screenshots/Project-EM1.png" width="400"></td>
+    <td><img src="screenshots/Project-EM2.png" width="400"></td>
+    <td><img src="screenshots/Project-EM3.png" width="400"></td>
+    <td><img src="screenshots/Project-EM4.png" width="400"></td>
+    <td><img src="screenshots/Project-EM5.png" width="400"></td>
+    <td><img src="screenshots/Project-EM6.png" width="400"></td>
+    <td><img src="screenshots/Project-EM7.png" width="400"></td>
+    <td><img src="screenshots/Project-EM8.png" width="400"></td>
+    <td><img src="screenshots/Project-EM9.png" width="400"></td>
+    <td><img src="screenshots/Project-EM10.png" width="400"></td>
   </tr>
   <tr>
     <td align="center">Home Page</td>
