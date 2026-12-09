@@ -100,7 +100,7 @@ cd email-client-app/backend
    localhost:5173
    ```
 
-##Screenshots
+## Screenshots
 <table>
   <tr>
     <td><img src="screenshots/Project-EM-1.png" width="400"></td>
@@ -113,9 +113,5 @@ cd email-client-app/backend
     <td><img src="screenshots/Project-EM-8.png" width="400"></td>
     <td><img src="screenshots/Project-EM-9.png" width="400"></td>
     <td><img src="screenshots/Project-EM-10.png" width="400"></td>
-  </tr>
-  <tr>
-    <td align="center">Home Page</td>
-    <td align="center">Login Page</td>
   </tr>
 </table>
