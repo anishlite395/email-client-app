@@ -99,3 +99,23 @@ cd email-client-app/backend
    ```
    localhost:5173
    ```
+
+##Screenshots
+<table>
+  <tr>
+    <td><img src="screenshots/EM1.png" width="400"></td>
+    <td><img src="screenshots/EM2.png" width="400"></td>
+    <td><img src="screenshots/EM3.png" width="400"></td>
+    <td><img src="screenshots/EM4.png" width="400"></td>
+    <td><img src="screenshots/EM5.png" width="400"></td>
+    <td><img src="screenshots/EM6.png" width="400"></td>
+    <td><img src="screenshots/EM7.png" width="400"></td>
+    <td><img src="screenshots/EM8.png" width="400"></td>
+    <td><img src="screenshots/EM9.png" width="400"></td>
+    <td><img src="screenshots/EM10.png" width="400"></td>
+  </tr>
+  <tr>
+    <td align="center">Home Page</td>
+    <td align="center">Login Page</td>
+  </tr>
+</table>
